@@ -14,7 +14,7 @@ Escribimos cada ASR como una historia de usuario: como tal rol, quiero tal capac
 
 ## Las 10 historias
 
-1. **ASR-01**, [issue #1](https://github.com/gandaraco/solventa-misw4202/issues/1), Latencia, prioridad alta. Fijar un presupuesto de latencia de máximo 120 ms por cada dependencia externa que consulta la cotización, con timeout duro a 700 ms.
+1. **ASR-01**, [issue #12](https://github.com/gandaraco/solventa-misw4202/issues/12), Latencia, prioridad alta. Fijar un presupuesto de latencia de máximo 120 ms por cada dependencia externa que consulta la cotización, con timeout duro a 700 ms.
 2. **ASR-02**, [issue #2](https://github.com/gandaraco/solventa-misw4202/issues/2), Latencia, prioridad alta. Degradar con caché o un valor por defecto cuando un proveedor externo está lento o caído, sin romper el presupuesto total del journey.
 3. **ASR-03**, [issue #3](https://github.com/gandaraco/solventa-misw4202/issues/3), Escalabilidad, prioridad alta. Absorber el pico de una campaña de un socio, pasando de 500 a 50.000 cotizaciones por minuto con autoescalado en menos de 60 segundos.
 4. **ASR-04**, [issue #4](https://github.com/gandaraco/solventa-misw4202/issues/4), Escalabilidad, prioridad media. Ingerir al menos un millón de eventos paramétricos en 10 minutos sin perder ninguno, usando contrapresión.
@@ -23,7 +23,7 @@ Escribimos cada ASR como una historia de usuario: como tal rol, quiero tal capac
 7. **ASR-07**, [issue #7](https://github.com/gandaraco/solventa-misw4202/issues/7), Seguridad, prioridad alta. Cifrar en tránsito y en reposo, tokenizar la información personal y cumplir PCI-DSS en pagos.
 8. **ASR-08**, [issue #8](https://github.com/gandaraco/solventa-misw4202/issues/8), Seguridad, prioridad alta. Permitir revocar el consentimiento en menos de 5 minutos y que toda decisión de suscripción sea trazable y explicable al 100%.
 9. **ASR-09**, [issue #9](https://github.com/gandaraco/solventa-misw4202/issues/9), Facilidad de modificación, prioridad media. Lanzar un ramo de seguro nuevo tocando solo componentes acotados, en máximo 2 semanas equipo.
-10. **ASR-10**, [issue #10](https://github.com/gandaraco/solventa-misw4202/issues/10), Facilidad de integración, prioridad alta. Integrar a un socio de distribución nuevo en menos de una semana, sin tocar el núcleo de la plataforma.
+10. **ASR-10**, [issue #13](https://github.com/gandaraco/solventa-misw4202/issues/13), Facilidad de integración, prioridad alta. Integrar a un socio de distribución nuevo en menos de una semana, sin tocar el núcleo de la plataforma.
 
 ## Qué tan cubierto queda el caso
 
