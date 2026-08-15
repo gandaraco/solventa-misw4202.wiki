@@ -5,3 +5,5 @@ Wiki del proyecto de arquitectura para Solventa, una aseguradora digital fictici
 ## Páginas
 
 - [Backlog de Arquitectura](Backlog-de-Arquitectura): las 10 historias de arquitectura, ASRs, identificadas a partir del caso.
+
+# ASR's sobre Disponibilidad
